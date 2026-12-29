@@ -1,5 +1,5 @@
-const API_URL = `${import.meta.env.VITE_API_BASE_URL}/students`;
-
+// const API_URL = `${import.meta.env.VITE_API_BASE_URL}/students`;
+const API_URL = "https://fsd-3-project.onrender.com";
 export const getStudents = async () => {
   const response = await fetch(API_URL);
 
